@@ -5,6 +5,7 @@
             "Devvime\\PHPLib\\": "src/"
         }
     },
+    "license": "MIT",
     "require": {
         "phpmailer/phpmailer": "^7.0",
         "vlucas/valitron": "^1.4",
