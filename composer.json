@@ -1,0 +1,15 @@
+{
+    "name": "devvime/php-lib",
+    "autoload": {
+        "psr-4": {
+            "Devvime\\PHPLib\\": "src/"
+        }
+    },
+    "require": {
+        "phpmailer/phpmailer": "^7.0",
+        "vlucas/valitron": "^1.4",
+        "mustache/mustache": "^3.0",
+        "firebase/php-jwt": "^7.0",
+        "catfan/medoo": "^2.2"
+    }
+}
